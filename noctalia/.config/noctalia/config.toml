@@ -189,9 +189,6 @@ color = "secondary"
 display = "text_only"
 
 [widget.bar]
-type = "salemsayed/codexbar-meter:bar"
-
-[widget.bar_2]
 extras = "none"
 scale = 1.1500000000000001
 show_value = false
