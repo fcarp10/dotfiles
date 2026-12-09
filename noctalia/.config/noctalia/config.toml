@@ -4,7 +4,7 @@ enabled = true
 [bar.default]
 capsule = true
 center = []
-end = [ "bar", "bar_2", "tray", "media", "group:g3", "group:g2", "group:g1", "clock" ]
+end = [ "tray", "media", "bar", "group:g3", "group:g2", "group:g1", "clock" ]
 margin_ends = 0
 radius_top_left = 0
 radius_top_right = 0
@@ -73,10 +73,13 @@ behavior_order = [ "screen-off", "lock", "lock-and-suspend" ]
 [location]
 address = ""
 
+[lockscreen]
+lock_before_suspend = false
+
 [lockscreen_widgets]
 enabled = false
 schema_version = 2
-widget_order = [ "lockscreen-login-box@DP-1", "lockscreen-login-box@DP-3" ]
+widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-login-box@DP-1", "lockscreen-login-box@DP-3" ]
 
     [lockscreen_widgets.grid]
     cell_size = 16
@@ -137,6 +140,33 @@ widget_order = [ "lockscreen-login-box@DP-1", "lockscreen-login-box@DP-3" ]
         show_unlock_hint = true
         show_weather = true
 
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 768.0
+    cy = 778.0
+    output = "eDP-1"
+    placement_height = 960.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
 [osd]
 offset_y = 50
 position = "bottom_center"
@@ -170,19 +200,22 @@ wallpaper_scheme = "m3-content"
     enable_community_templates = true
 
 [wallpaper]
-directory = "/home/broly/.config/backgrounds"
+directory = "~/.config/backgrounds"
 
     [wallpaper.default]
-    path = "/home/broly/.config/backgrounds/gta6-dark.jpg"
+    path = "~/.config/backgrounds/gta6-dark.jpg"
 
     [wallpaper.last]
-    path = "/home/broly/.config/backgrounds/gta6-dark.jpg"
+    path = "~/.config/backgrounds/gta6-dark.jpg"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/broly/.config/backgrounds/gta6-dark.jpg"
+    path = "~/.config/backgrounds/gta6-dark.jpg"
 
     [wallpaper.monitors.DP-3]
-    path = "/home/broly/.config/backgrounds/gta6-dark.jpg"
+    path = "~/.config/backgrounds/gta6-dark.jpg"
+
+    [wallpaper.monitors.eDP-1]
+    path = "~/.config/backgrounds/gta6-dark.jpg"
 
 [widget.active_window]
 color = "secondary"
@@ -195,6 +228,11 @@ show_value = false
 type = "felipeartur/ai-usagebar:bar"
 vendor = "opencode-go"
 visualization = "none"
+
+[widget.battery]
+display_mode = "graphic"
+scale = 0.75
+show_label = false
 
 [widget.bluetooth]
 capsule = true
@@ -242,5 +280,6 @@ show_label = false
 [widget.workspaces]
 empty_color = "on_surface_variant"
 focused_color = "tertiary"
+font_weight = 700
 labels_only_when_occupied = true
 occupied_color = "on_surface"
