@@ -70,6 +70,9 @@ behavior_order = [ "screen-off", "lock", "lock-and-suspend" ]
     enabled = true
     timeout = 300.0
 
+[location]
+address = ""
+
 [lockscreen_widgets]
 enabled = false
 schema_version = 2
@@ -161,8 +164,8 @@ source = "builtin"
 wallpaper_scheme = "m3-content"
 
     [theme.templates]
-    builtin_ids = [ "alacritty", "btop", "gtk3", "gtk4", "kitty" ]
-    community_ids = [ "opencode", "brave", "zen-browser", "vscode" ]
+    builtin_ids = [ "alacritty", "btop", "gtk3", "gtk4", "kitty", "niri" ]
+    community_ids = [ "brave", "zen-browser", "vscode" ]
     enable_builtin_templates = true
     enable_community_templates = true
 
@@ -191,9 +194,10 @@ type = "salemsayed/codexbar-meter:bar"
 [widget.bar_2]
 extras = "none"
 scale = 1.1500000000000001
+show_value = false
 type = "felipeartur/ai-usagebar:bar"
 vendor = "opencode-go"
-visualization = "gauge"
+visualization = "none"
 
 [widget.bluetooth]
 capsule = true
