@@ -275,3 +275,5 @@ binds {
 
 }
 
+
+include "noctalia.kdl"

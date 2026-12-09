@@ -3,14 +3,14 @@
         {
             "active_mode": 0,
             "colors": [
-                65478,
-                65478,
-                65478,
-                65478,
-                65478,
-                65478,
-                65478,
-                65478
+                65416,
+                65416,
+                65416,
+                65416,
+                65416,
+                65416,
+                65416,
+                65416
             ],
             "configuration": null,
             "description": "ENE SMBus Device",
@@ -209,14 +209,14 @@
         {
             "active_mode": 0,
             "colors": [
-                65478,
-                65478,
-                65478,
-                65478,
-                65478,
-                65478,
-                65478,
-                65478
+                65416,
+                65416,
+                65416,
+                65416,
+                65416,
+                65416,
+                65416,
+                65416
             ],
             "configuration": null,
             "description": "ENE SMBus Device",
@@ -415,10 +415,10 @@
         {
             "active_mode": 0,
             "colors": [
-                65478,
-                65478,
-                65478,
-                65478
+                65416,
+                65416,
+                65416,
+                65416
             ],
             "configuration": null,
             "description": "ENE SMBus Device",
@@ -603,137 +603,13 @@
             ]
         },
         {
-            "active_mode": 1,
-            "colors": [
-                65478,
-                65478
-            ],
-            "description": "Logitech Wireless Lightspeed Device",
-            "display_name": "",
-            "flags": 1,
-            "leds": [
-                {
-                    "name": "Primary LED"
-                },
-                {
-                    "name": "Logo LED"
-                }
-            ],
-            "location": "HID: /dev/hidraw9 (Receiver) \r\nWireless Index: 255",
-            "modes": [
-                {
-                    "brightness": 0,
-                    "brightness_max": 0,
-                    "brightness_min": 0,
-                    "color_mode": 0,
-                    "colors_max": 0,
-                    "colors_min": 0,
-                    "direction": 0,
-                    "flags": 0,
-                    "name": "Off",
-                    "speed": 0,
-                    "speed_max": 0,
-                    "speed_min": 0
-                },
-                {
-                    "brightness": 0,
-                    "brightness_max": 0,
-                    "brightness_min": 0,
-                    "color_mode": 1,
-                    "colors_max": 0,
-                    "colors_min": 0,
-                    "direction": 0,
-                    "flags": 32,
-                    "name": "Direct",
-                    "speed": 0,
-                    "speed_max": 0,
-                    "speed_min": 0
-                },
-                {
-                    "brightness": 100,
-                    "brightness_max": 100,
-                    "brightness_min": 1,
-                    "color_mode": 1,
-                    "colors_max": 0,
-                    "colors_min": 0,
-                    "direction": 0,
-                    "flags": 48,
-                    "name": "Static",
-                    "speed": 0,
-                    "speed_max": 0,
-                    "speed_min": 0
-                },
-                {
-                    "brightness": 100,
-                    "brightness_max": 100,
-                    "brightness_min": 1,
-                    "color_mode": 0,
-                    "colors_max": 0,
-                    "colors_min": 0,
-                    "direction": 0,
-                    "flags": 17,
-                    "name": "Spectrum Cycle",
-                    "speed": 50,
-                    "speed_max": 10,
-                    "speed_min": 200
-                },
-                {
-                    "brightness": 100,
-                    "brightness_max": 100,
-                    "brightness_min": 1,
-                    "color_mode": 1,
-                    "colors_max": 0,
-                    "colors_min": 0,
-                    "direction": 0,
-                    "flags": 49,
-                    "name": "Breathing",
-                    "speed": 50,
-                    "speed_max": 10,
-                    "speed_min": 200
-                }
-            ],
-            "name": "G403 Prodigy Wired/Wireless Gaming Mouse",
-            "serial": "",
-            "type": 6,
-            "vendor": "Logitech",
-            "version": "",
-            "zones": [
-                {
-                    "display_name": "",
-                    "flags": 0,
-                    "leds_count": 1,
-                    "leds_max": 1,
-                    "leds_min": 1,
-                    "matrix_map": {
-                        "height": 0,
-                        "width": 0
-                    },
-                    "name": "Primary Zone",
-                    "type": 0
-                },
-                {
-                    "display_name": "",
-                    "flags": 0,
-                    "leds_count": 1,
-                    "leds_max": 1,
-                    "leds_min": 1,
-                    "matrix_map": {
-                        "height": 0,
-                        "width": 0
-                    },
-                    "name": "Logo Zone",
-                    "type": 0
-                }
-            ]
-        },
-        {
             "active_mode": 0,
             "colors": [
-                65478,
-                65478,
-                65478,
-                65478,
-                65478
+                65416,
+                65416,
+                65416,
+                65416,
+                65416
             ],
             "configuration": null,
             "description": "ASUS Aura USB Mainboard Device",
@@ -1071,6 +947,130 @@
                     },
                     "name": "Addressable RGB Header 1",
                     "type": 1
+                }
+            ]
+        },
+        {
+            "active_mode": 1,
+            "colors": [
+                65416,
+                65416
+            ],
+            "description": "Logitech Wireless Lightspeed Device",
+            "display_name": "",
+            "flags": 1,
+            "leds": [
+                {
+                    "name": "Primary LED"
+                },
+                {
+                    "name": "Logo LED"
+                }
+            ],
+            "location": "HID: /dev/hidraw9 (Receiver) \r\nWireless Index: 255",
+            "modes": [
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 0,
+                    "name": "Off",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 32,
+                    "name": "Direct",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 100,
+                    "brightness_max": 100,
+                    "brightness_min": 1,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 48,
+                    "name": "Static",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 100,
+                    "brightness_max": 100,
+                    "brightness_min": 1,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 17,
+                    "name": "Spectrum Cycle",
+                    "speed": 50,
+                    "speed_max": 10,
+                    "speed_min": 200
+                },
+                {
+                    "brightness": 100,
+                    "brightness_max": 100,
+                    "brightness_min": 1,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 49,
+                    "name": "Breathing",
+                    "speed": 50,
+                    "speed_max": 10,
+                    "speed_min": 200
+                }
+            ],
+            "name": "G403 Prodigy Wired/Wireless Gaming Mouse",
+            "serial": "",
+            "type": 6,
+            "vendor": "Logitech",
+            "version": "",
+            "zones": [
+                {
+                    "display_name": "",
+                    "flags": 0,
+                    "leds_count": 1,
+                    "leds_max": 1,
+                    "leds_min": 1,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Primary Zone",
+                    "type": 0
+                },
+                {
+                    "display_name": "",
+                    "flags": 0,
+                    "leds_count": 1,
+                    "leds_max": 1,
+                    "leds_min": 1,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Logo Zone",
+                    "type": 0
                 }
             ]
         },
@@ -1641,18 +1641,18 @@
                                 65280
                             ],
                             [
-                                85.0,
+                                80.0,
                                 65535
                             ],
                             [
-                                95.0,
+                                90.0,
                                 255
                             ]
                         ]
                     },
                     "name": "cpu-temp",
                     "refresh_interval": 100,
-                    "running": true
+                    "running": false
                 }
             ]
         }

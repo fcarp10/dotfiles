@@ -62,6 +62,7 @@ behavior_order = [ "screen-off", "lock", "lock-and-suspend" ]
     action = "suspend"
     enabled = true
     lock_before_suspend = false
+    resume_command = "/usr/bin/openrgb -p all_off"
     timeout = 900.0
 
     [idle.behavior.screen-off]

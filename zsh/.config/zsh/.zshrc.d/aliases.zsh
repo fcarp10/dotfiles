@@ -38,4 +38,4 @@ alias color-picker='grim -g "$(slurp -p)" -t ppm - | convert - -format "%[pixel:
 
 ## apps ##
 alias steam-hdr='gamescope --fullscreen -w 2560 -h 1440 -r 360 --adaptive-sync --hdr-enabled --hdr-debug-force-output --hdr-sdr-content-nits 450 --steam -- env ENABLE_GAMESCOPE_WSI=1 steam -bigpicture'
-alias llama='llama-server -hf yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF:Q6_K -c 64000 --n-gpu-layers 99 --no-mmap -fa on --jinja --temp 1.0 --top-p 0.95 --top-k 64 --host 127.0.0.1 --port 8033'
+alias hermes='docker exec -it hermes hermes --tui'

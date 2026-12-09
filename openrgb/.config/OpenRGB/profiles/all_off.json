@@ -413,7 +413,7 @@
             ]
         },
         {
-            "active_mode": 0,
+            "active_mode": 1,
             "colors": [
                 5813248,
                 5813248,
@@ -603,7 +603,7 @@
             ]
         },
         {
-            "active_mode": 0,
+            "active_mode": 1,
             "colors": [
                 0,
                 0,
