@@ -79,7 +79,7 @@ lock_before_suspend = false
 [lockscreen_widgets]
 enabled = false
 schema_version = 2
-widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-login-box@DP-1", "lockscreen-login-box@DP-3" ]
+widget_order = [ "lockscreen-login-box@DP-1", "lockscreen-login-box@DP-3" ]
 
     [lockscreen_widgets.grid]
     cell_size = 16
@@ -195,7 +195,7 @@ wallpaper_scheme = "m3-content"
 
     [theme.templates]
     builtin_ids = [ "alacritty", "btop", "gtk3", "gtk4", "kitty", "niri" ]
-    community_ids = [ "brave", "zen-browser", "vscode" ]
+    community_ids = [ "pi-agent", "brave", "zen-browser", "vscode" ]
     enable_builtin_templates = true
     enable_community_templates = true
 
@@ -222,7 +222,6 @@ color = "secondary"
 display = "text_only"
 
 [widget.bar]
-extras = "none"
 scale = 1.1500000000000001
 show_value = false
 type = "felipeartur/ai-usagebar:bar"

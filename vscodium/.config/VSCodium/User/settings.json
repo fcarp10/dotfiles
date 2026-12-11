@@ -198,7 +198,6 @@
     ],
     "roo-cline.deniedCommands": [],
     "git.openRepositoryInParentFolders": "never",
-    "workbench.colorTheme": "Noctalia Generated",
     "markdown.extension.list.indentationSize": "inherit",
     "workbench.experimental.fontSize": 14,
     "workbench.sideBar.experimental.fontSize": 14,
@@ -234,5 +233,6 @@
     },
     "material-icon-theme.languages.associations": {},
     "claudeCode.preferredLocation": "sidebar",
-    "window.menuBarVisibility": "toggle"
+    "window.menuBarVisibility": "toggle",
+    "workbench.colorTheme": "NoctaliaTheme"
 }
